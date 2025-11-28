@@ -1,0 +1,4 @@
+def fact(n):
+    prod=1
+    prod=prod*i
+    return n
