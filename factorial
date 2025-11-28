@@ -1,4 +1,5 @@
 def fact(n):
     prod=1
-    prod=prod*i
-    return n
+    for i in range(n):
+        prod=prod*i
+    return prod
